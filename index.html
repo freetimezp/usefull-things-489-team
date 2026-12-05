@@ -1,150 +1,283 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+        <meta name="theme-color" content="#080d18" />
+        <meta
+            name="description"
+            content="Meet the people behind the magic. A little winter celebration of our team."
+        />
 
+        <title>Winter Crew — New Year 2027</title>
+
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- Styles -->
         <link rel="stylesheet" href="./assets/css/style.css" />
-        <title>Project</title>
     </head>
 
     <body>
-        <section class="team">
-            <div class="container">
-                <div class="row">
-                    <h1>Our Team</h1>
+        <main class="winter-app" id="winter-app">
+            <!-- Background -->
+            <div class="background" aria-hidden="true">
+                <div class="background__gradient"></div>
+                <div class="background__glow background__glow--one"></div>
+                <div class="background__glow background__glow--two"></div>
+                <div class="background__texture"></div>
+            </div>
 
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi magni eum placeat nostrum fuga
-                        delectus maiores qui quo blanditiis, impedit aliquid, hic tempora exercitationem asperiores.
-                        Exercitationem eius accusamus earum officiis praesentium dicta sint aliquam magnam aliquid
-                        vitae, totam neque. Id dicta provident sequi est, facilis modi dolore illum deleniti perferendis
-                        cumque accusamus non deserunt numquam dolor fugit. Expedita, commodi unde.
+            <!-- Snow -->
+            <div class="snow-layer" id="snow-layer" aria-hidden="true"></div>
+
+            <!-- Decorative background elements -->
+            <div class="decor decor--left" aria-hidden="true">
+                <span class="decor__branch"></span>
+            </div>
+
+            <div class="decor decor--right" aria-hidden="true">
+                <span class="decor__branch"></span>
+            </div>
+
+            <!-- Main interface -->
+            <div class="interface">
+                <!-- Header -->
+                <header class="header">
+                    <a class="brand" href="#" aria-label="Winter Crew home">
+                        <span class="brand__icon">✳</span>
+
+                        <span class="brand__text">
+                            WINTER<span>CREW</span>
+                        </span>
+                    </a>
+
+                    <div class="header__center">
+                        <span class="header__line"></span>
+                        <span class="header__edition">THE HOLIDAY EDITION</span>
+                        <span class="header__line"></span>
+                    </div>
+
+                    <div class="header__right">
+                        <span class="header__year">2027</span>
+                        <span class="header__sparkle">✦</span>
+                    </div>
+                </header>
+
+                <!-- Hero -->
+                <section class="hero" aria-labelledby="hero-title">
+                    <div class="hero__eyebrow">
+                        <span class="hero__star">✦</span>
+                        <span>A LITTLE MAGIC, A LOT OF PERSONALITY</span>
+                        <span class="hero__star">✦</span>
+                    </div>
+
+                    <h1 class="hero__title" id="hero-title">
+                        THE PEOPLE
+                        <span>BEHIND THE MAGIC</span>
+                    </h1>
+
+                    <p class="hero__description">
+                        Every great year is made of unforgettable people. Meet
+                        the crew making this one special.
                     </p>
-                </div>
+                </section>
 
-                <div class="row">
-                    <div class="column">
-                        <div class="imgBox">
-                            <img src="./assets/images/1.jpg" alt="" />
-                        </div>
+                <!-- Garland stage -->
+                <section
+                    class="team-stage"
+                    id="team-stage"
+                    aria-label="Meet our team"
+                >
+                    <!-- Garland -->
+                    <div class="garland" aria-hidden="true">
+                        <div class="garland__lights" id="garland-lights"></div>
+                    </div>
 
-                        <div class="details">
-                            <h3>
-                                Member Name <br />
-                                <span>CEO & Founder</span>
-                            </h3>
-
-                            <ul>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-facebook"></if></a>
-                                </li>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-instagram"></if></a>
-                                </li>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-linkedin"></if></a>
-                                </li>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-youtube"></if></a>
-                                </li>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-twitter"></if></a>
-                                </li>
-                            </ul>
+                    <!-- Team slider -->
+                    <div class="team-slider" id="team-slider">
+                        <div
+                            class="team-track"
+                            id="team-track"
+                            aria-live="polite"
+                        >
+                            <!-- Team ornaments generated by JavaScript -->
                         </div>
                     </div>
-                    <div class="column">
-                        <div class="imgBox"><img src="./assets/images/2.jpg" alt="" /></div>
 
-                        <div class="details">
-                            <h3>
-                                Member Name <br />
-                                <span>CEO & Founder</span>
-                            </h3>
+                    <!-- Ornament interaction hint -->
+                    <div class="stage-hint">
+                        <span class="stage-hint__icon">✧</span>
+                        <span>HOVER TO MAKE IT GLOW · CLICK TO MEET</span>
+                        <span class="stage-hint__icon">✧</span>
+                    </div>
+                </section>
 
-                            <ul>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-facebook"></if></a>
-                                </li>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-instagram"></if></a>
-                                </li>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-linkedin"></if></a>
-                                </li>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-youtube"></if></a>
-                                </li>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-twitter"></if></a>
-                                </li>
-                            </ul>
+                <!-- Team navigation -->
+                <nav
+                    class="team-navigation"
+                    aria-label="Team member navigation"
+                >
+                    <button
+                        class="nav-arrow nav-arrow--prev"
+                        id="prev-member"
+                        type="button"
+                        aria-label="Previous team member"
+                    >
+                        <span>←</span>
+                    </button>
+
+                    <div class="team-pagination">
+                        <span
+                            class="team-pagination__current"
+                            id="current-number"
+                        >
+                            01
+                        </span>
+
+                        <span class="team-pagination__divider"></span>
+
+                        <span class="team-pagination__total" id="total-number">
+                            06
+                        </span>
+                    </div>
+
+                    <div
+                        class="team-progress"
+                        role="progressbar"
+                        aria-label="Team slider progress"
+                        aria-valuemin="1"
+                        aria-valuemax="6"
+                        aria-valuenow="1"
+                        id="team-progress"
+                    >
+                        <span
+                            class="team-progress__fill"
+                            id="progress-fill"
+                        ></span>
+                    </div>
+
+                    <button
+                        class="nav-arrow nav-arrow--next"
+                        id="next-member"
+                        type="button"
+                        aria-label="Next team member"
+                    >
+                        <span>→</span>
+                    </button>
+                </nav>
+
+                <!-- Footer -->
+                <footer class="footer">
+                    <div class="footer__left">
+                        <span class="footer__snowflake">❄</span>
+                        <span>MADE WITH HOLIDAY MAGIC</span>
+                    </div>
+
+                    <div class="footer__center">
+                        <span>ONE TEAM</span>
+                        <span class="footer__separator">·</span>
+                        <span>ONE BIG CELEBRATION</span>
+                    </div>
+
+                    <div class="footer__right">
+                        <span>HAPPY NEW YEAR</span>
+                        <span class="footer__sparkle">✦</span>
+                    </div>
+                </footer>
+            </div>
+
+            <!-- Member spotlight modal -->
+            <div
+                class="member-modal"
+                id="member-modal"
+                aria-hidden="true"
+                inert
+            >
+                <div class="member-modal__backdrop" data-close-modal></div>
+
+                <div
+                    class="member-modal__content"
+                    role="dialog"
+                    aria-modal="true"
+                    aria-labelledby="modal-name"
+                >
+                    <button
+                        class="member-modal__close"
+                        id="close-modal"
+                        type="button"
+                        aria-label="Close team member details"
+                    >
+                        ×
+                    </button>
+
+                    <div class="member-modal__ornament" id="modal-ornament">
+                        <div class="member-modal__image-wrap">
+                            <img
+                                class="member-modal__image"
+                                id="modal-image"
+                                src=""
+                                alt=""
+                            />
                         </div>
                     </div>
-                    <div class="column">
-                        <div class="imgBox"><img src="./assets/images/3.jpg" alt="" /></div>
 
-                        <div class="details">
-                            <h3>
-                                Member Name <br />
-                                <span>CEO & Founder</span>
-                            </h3>
+                    <div class="member-modal__details">
+                        <span class="member-modal__eyebrow">
+                            ✦ OFFICIAL HOLIDAY CREW ✦
+                        </span>
 
-                            <ul>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-facebook"></if></a>
-                                </li>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-instagram"></if></a>
-                                </li>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-linkedin"></if></a>
-                                </li>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-youtube"></if></a>
-                                </li>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-twitter"></if></a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="column">
-                        <div class="imgBox"><img src="./assets/images/4.jpg" alt="" /></div>
+                        <h2 class="member-modal__name" id="modal-name">
+                            Team Member
+                        </h2>
 
-                        <div class="details">
-                            <h3>
-                                Member Name <br />
-                                <span>CEO & Founder</span>
-                            </h3>
+                        <p class="member-modal__role" id="modal-role">
+                            Holiday Specialist
+                        </p>
 
-                            <ul>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-facebook"></if></a>
-                                </li>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-instagram"></if></a>
-                                </li>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-linkedin"></if></a>
-                                </li>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-youtube"></if></a>
-                                </li>
-                                <li>
-                                    <a href="#"><if class="fa-brands fa-twitter"></if></a>
-                                </li>
-                            </ul>
-                        </div>
+                        <p
+                            class="member-modal__description"
+                            id="modal-description"
+                        >
+                            Making every celebration unforgettable.
+                        </p>
                     </div>
                 </div>
             </div>
-        </section>
 
-        <script src="./assets/js/main.js"></script>
+            <!-- Ambient sound toggle placeholder -->
+            <button
+                class="sound-toggle"
+                id="sound-toggle"
+                type="button"
+                aria-label="Toggle ambient sound"
+                aria-pressed="false"
+            >
+                <span class="sound-toggle__icon">♫</span>
+            </button>
+        </main>
+
+        <!-- GSAP -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"
+            defer
+        ></script>
+
+        <!-- Application modules -->
+        <script src="./assets/js/data.js" defer></script>
+
+        <script src="./assets/js/snow.js" defer></script>
+        <script src="./assets/js/animations.js" defer></script>
+        <script src="./assets/js/slider.js" defer></script>
+
+        <script src="./assets/js/main.js" defer></script>
     </body>
 </html>
